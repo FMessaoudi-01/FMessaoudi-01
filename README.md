@@ -7,11 +7,11 @@
 </pre>
 
 <h3 style="margin:14px 0 4px; color:#bfffea; text-shadow:0 0 10px rgba(0,255,204,0.12);">
-<span style="color:#00ffcc">“Understand the system. Break it. Fix it better.”</span>
+<span style="color:#00ffcc">“Once you stop learning, you start dying.”</span>
 </h3>
 
 <p style="margin:6px 0 18px; color:#c8f5e5; max-width:760px;">
-I’m <strong style="color:#80fff0">Fatma Messaoudi</strong>, cybersecurity engineer & Web3 security researcher. I build labs, hunt logic bugs, and document my findings.
+I’m <strong style="color:#80fff0">Fatma Messaoudi</strong>, cybersecurity engineer & Web3 security researcher. I build labs, hunt logic bugs and document my findings.
 </p>
 
 </div>
